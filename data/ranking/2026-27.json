@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "Sveriges riksdag",
   "periodId": "2026-27",
-  "totalVotes": 16,
+  "totalVotes": 17,
   "minEligibleVotes": 2,
   "ranked": [
     {
@@ -14,11 +14,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -28,13 +28,13 @@
       "party": "M",
       "constituency": "Stockholms län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 3,
         "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -45,12 +45,12 @@
       "constituency": "Skåne läns södra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -61,12 +61,12 @@
       "constituency": "Hallands län",
       "counts": {
         "ja": 7,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -77,12 +77,12 @@
       "constituency": "Hallands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -93,12 +93,12 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 6,
-        "nej": 9,
+        "nej": 10,
         "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -110,11 +110,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -124,13 +124,13 @@
       "party": "M",
       "constituency": "Skåne läns västra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -141,12 +141,12 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -156,13 +156,13 @@
       "party": "M",
       "constituency": "Södermanlands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -173,12 +173,12 @@
       "constituency": "Göteborgs kommun",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -189,12 +189,12 @@
       "constituency": "Västmanlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -204,13 +204,13 @@
       "party": "M",
       "constituency": "Skåne läns södra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -222,11 +222,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -236,13 +236,13 @@
       "party": "L",
       "constituency": "Stockholms län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -253,12 +253,12 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -268,13 +268,13 @@
       "party": "C",
       "constituency": "Västra Götalands läns västra",
       "counts": {
-        "ja": 15,
+        "ja": 16,
         "nej": 1,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -285,12 +285,12 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 7,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -302,11 +302,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -318,11 +318,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -333,12 +333,12 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 7,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -349,12 +349,12 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -366,27 +366,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0592345073323",
-      "name": "Anna af Sillén",
-      "party": "M",
-      "constituency": "Södermanlands län",
-      "counts": {
-        "ja": 12,
-        "nej": 4,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -397,12 +381,28 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0592345073323",
+      "name": "Anna Sillén",
+      "party": "M",
+      "constituency": "Södermanlands län",
+      "counts": {
+        "ja": 13,
+        "nej": 4,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -412,13 +412,13 @@
       "party": "M",
       "constituency": "Västra Götalands läns västra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -429,12 +429,12 @@
       "constituency": "Skåne läns norra och östra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -445,12 +445,12 @@
       "constituency": "Västernorrlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -461,12 +461,12 @@
       "constituency": "Jämtlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -476,13 +476,13 @@
       "party": "C",
       "constituency": "Västernorrlands län",
       "counts": {
-        "ja": 15,
+        "ja": 16,
         "nej": 1,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -492,13 +492,13 @@
       "party": "M",
       "constituency": "Västra Götalands läns södra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -509,12 +509,12 @@
       "constituency": "Hallands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -526,11 +526,11 @@
       "counts": {
         "ja": 8,
         "nej": 4,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 12,
-      "present": 12,
+      "eligible": 13,
+      "present": 13,
       "attendance": 1
     },
     {
@@ -542,11 +542,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -557,12 +557,12 @@
       "constituency": "Malmö kommun",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -573,12 +573,12 @@
       "constituency": "Västra Götalands läns västra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -589,12 +589,12 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -605,12 +605,12 @@
       "constituency": "Jönköpings län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -621,12 +621,12 @@
       "constituency": "Malmö kommun",
       "counts": {
         "ja": 7,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -637,12 +637,12 @@
       "constituency": "Malmö kommun",
       "counts": {
         "ja": 6,
-        "nej": 9,
+        "nej": 10,
         "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -653,12 +653,12 @@
       "constituency": "Norrbottens län",
       "counts": {
         "ja": 7,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -669,12 +669,12 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -685,12 +685,12 @@
       "constituency": "Skåne läns norra och östra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -701,12 +701,12 @@
       "constituency": "Västerbottens län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -718,11 +718,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -732,13 +732,13 @@
       "party": "M",
       "constituency": "Skåne läns södra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -748,13 +748,13 @@
       "party": "KD",
       "constituency": "Stockholms kommun",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -765,12 +765,12 @@
       "constituency": "Örebro län",
       "counts": {
         "ja": 6,
-        "nej": 9,
+        "nej": 10,
         "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -780,13 +780,13 @@
       "party": "KD",
       "constituency": "Jönköpings län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -797,12 +797,12 @@
       "constituency": "Västra Götalands läns västra",
       "counts": {
         "ja": 7,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -812,13 +812,13 @@
       "party": "M",
       "constituency": "Västmanlands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -829,12 +829,12 @@
       "constituency": "Gävleborgs län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -845,12 +845,12 @@
       "constituency": "Västerbottens län",
       "counts": {
         "ja": 7,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -860,13 +860,13 @@
       "party": "C",
       "constituency": "Uppsala län",
       "counts": {
-        "ja": 15,
+        "ja": 16,
         "nej": 1,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -876,13 +876,13 @@
       "party": "KD",
       "constituency": "Skåne läns södra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -892,13 +892,13 @@
       "party": "L",
       "constituency": "Västra Götalands läns norra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -908,13 +908,13 @@
       "party": "M",
       "constituency": "Stockholms kommun",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -924,13 +924,13 @@
       "party": "M",
       "constituency": "Västra Götalands läns östra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -940,13 +940,13 @@
       "party": "KD",
       "constituency": "Stockholms län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -956,13 +956,13 @@
       "party": "C",
       "constituency": "Hallands län",
       "counts": {
-        "ja": 15,
+        "ja": 16,
         "nej": 1,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -973,12 +973,12 @@
       "constituency": "Jönköpings län",
       "counts": {
         "ja": 7,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -989,12 +989,12 @@
       "constituency": "Skåne läns södra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1006,11 +1006,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1020,13 +1020,13 @@
       "party": "M",
       "constituency": "Dalarnas län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1036,13 +1036,13 @@
       "party": "KD",
       "constituency": "Västra Götalands läns östra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1053,12 +1053,12 @@
       "constituency": "Göteborgs kommun",
       "counts": {
         "ja": 7,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1068,13 +1068,13 @@
       "party": "C",
       "constituency": "Värmlands län",
       "counts": {
-        "ja": 15,
+        "ja": 16,
         "nej": 1,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1084,13 +1084,13 @@
       "party": "M",
       "constituency": "Skåne läns norra och östra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1101,12 +1101,12 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1117,12 +1117,12 @@
       "constituency": "Västra Götalands läns norra",
       "counts": {
         "ja": 7,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1132,13 +1132,13 @@
       "party": "M",
       "constituency": "Göteborgs kommun",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1150,11 +1150,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1166,11 +1166,11 @@
       "counts": {
         "ja": 10,
         "nej": 6,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1180,13 +1180,13 @@
       "party": "M",
       "constituency": "Västra Götalands läns västra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1198,11 +1198,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1212,13 +1212,13 @@
       "party": "M",
       "constituency": "Skåne läns södra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 3,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 15,
-      "present": 15,
+      "eligible": 16,
+      "present": 16,
       "attendance": 1
     },
     {
@@ -1228,13 +1228,13 @@
       "party": "L",
       "constituency": "Västra Götalands läns västra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1244,13 +1244,13 @@
       "party": "L",
       "constituency": "Stockholms kommun",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1260,13 +1260,13 @@
       "party": "M",
       "constituency": "Jämtlands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1278,11 +1278,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1293,12 +1293,12 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1310,11 +1310,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1325,12 +1325,12 @@
       "constituency": "Kalmar län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1342,11 +1342,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1358,11 +1358,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1373,12 +1373,12 @@
       "constituency": "Västra Götalands läns östra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1388,13 +1388,13 @@
       "party": "L",
       "constituency": "Jönköpings län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1405,12 +1405,12 @@
       "constituency": "Östergötlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1421,12 +1421,12 @@
       "constituency": "Skåne läns norra och östra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1437,12 +1437,12 @@
       "constituency": "Gotlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1452,13 +1452,13 @@
       "party": "M",
       "constituency": "Uppsala län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1470,11 +1470,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1483,6 +1483,470 @@
       "name": "Fredrik Lundh Sammeli",
       "party": "S",
       "constituency": "Norrbottens län",
+      "counts": {
+        "ja": 14,
+        "nej": 3,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0653904370212",
+      "name": "Fredrik Olovsson",
+      "party": "S",
+      "constituency": "Södermanlands län",
+      "counts": {
+        "ja": 15,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0398471271026",
+      "name": "Frida Tånghag",
+      "party": "V",
+      "constituency": "Göteborgs kommun",
+      "counts": {
+        "ja": 8,
+        "nej": 7,
+        "avstar": 2,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0870629548818",
+      "name": "Gunilla Gomér",
+      "party": "SD",
+      "constituency": "Västra Götalands läns västra",
+      "counts": {
+        "ja": 9,
+        "nej": 7,
+        "avstar": 1,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0984153507725",
+      "name": "Gustaf Göthberg",
+      "party": "M",
+      "constituency": "Göteborgs kommun",
+      "counts": {
+        "ja": 13,
+        "nej": 4,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "075747847023",
+      "name": "Gustaf Lantz",
+      "party": "S",
+      "constituency": "Uppsala län",
+      "counts": {
+        "ja": 15,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0411459873625",
+      "name": "Hanna Gunnarsson",
+      "party": "V",
+      "constituency": "Skåne läns södra",
+      "counts": {
+        "ja": 7,
+        "nej": 7,
+        "avstar": 3,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0727756996891",
+      "name": "Hanna Lindqvist",
+      "party": "MP",
+      "constituency": "Skåne läns södra",
+      "counts": {
+        "ja": 6,
+        "nej": 10,
+        "avstar": 1,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0963148100123",
+      "name": "Hanna Netterberg",
+      "party": "M",
+      "constituency": "Hallands län",
+      "counts": {
+        "ja": 13,
+        "nej": 4,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0921977442025",
+      "name": "Hanna Schölander",
+      "party": "L",
+      "constituency": "Hallands län",
+      "counts": {
+        "ja": 13,
+        "nej": 4,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0494242537816",
+      "name": "Hans Eklind",
+      "party": "KD",
+      "constituency": "Örebro län",
+      "counts": {
+        "ja": 13,
+        "nej": 4,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0739249519522",
+      "name": "Hawar Asaiesh",
+      "party": "V",
+      "constituency": "Västmanlands län",
+      "counts": {
+        "ja": 7,
+        "nej": 7,
+        "avstar": 3,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0903081277919",
+      "name": "Helena Vilhelmsson",
+      "party": "C",
+      "constituency": "Örebro län",
+      "counts": {
+        "ja": 16,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0926214745119",
+      "name": "Heléne Björklund",
+      "party": "S",
+      "constituency": "Blekinge län",
+      "counts": {
+        "ja": 15,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0682989845822",
+      "name": "Håkan Svenneling",
+      "party": "V",
+      "constituency": "Värmlands län",
+      "counts": {
+        "ja": 7,
+        "nej": 7,
+        "avstar": 3,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0604811710522",
+      "name": "Ida Drougge",
+      "party": "M",
+      "constituency": "Stockholms län",
+      "counts": {
+        "ja": 13,
+        "nej": 4,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0509830681123",
+      "name": "Ida Karkiainen",
+      "party": "S",
+      "constituency": "Norrbottens län",
+      "counts": {
+        "ja": 15,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0174658004428",
+      "name": "Ida Kors",
+      "party": "SD",
+      "constituency": "Jönköpings län",
+      "counts": {
+        "ja": 9,
+        "nej": 7,
+        "avstar": 1,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0742703244417",
+      "name": "Ilan Basso",
+      "party": "S",
+      "constituency": "Jönköpings län",
+      "counts": {
+        "ja": 15,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0995202822028",
+      "name": "Ilyas Hassan",
+      "party": "V",
+      "constituency": "Stockholms kommun",
+      "counts": {
+        "ja": 10,
+        "nej": 7,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0828001951212",
+      "name": "Ingemar Kihlström",
+      "party": "KD",
+      "constituency": "Västra Götalands läns södra",
+      "counts": {
+        "ja": 13,
+        "nej": 4,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0933340739714",
+      "name": "Ingrid Andreae",
+      "party": "S",
+      "constituency": "Göteborgs kommun",
+      "counts": {
+        "ja": 15,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0506482805418",
+      "name": "Isak From",
+      "party": "S",
+      "constituency": "Västerbottens län",
+      "counts": {
+        "ja": 15,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0184968091618",
+      "name": "Jan Riise",
+      "party": "MP",
+      "constituency": "Hallands län",
+      "counts": {
+        "ja": 6,
+        "nej": 10,
+        "avstar": 1,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0111528589028",
+      "name": "Jennie Bergius Eriksson",
+      "party": "M",
+      "constituency": "Västra Götalands läns norra",
+      "counts": {
+        "ja": 13,
+        "nej": 4,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0339894357417",
+      "name": "Jennie Nilsson",
+      "party": "S",
+      "constituency": "Hallands län",
+      "counts": {
+        "ja": 15,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "041849602329",
+      "name": "Jennifer Merelaid Hankins",
+      "party": "V",
+      "constituency": "Göteborgs kommun",
+      "counts": {
+        "ja": 7,
+        "nej": 7,
+        "avstar": 3,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0250583732424",
+      "name": "Jesper Skalberg Karlsson",
+      "party": "M",
+      "constituency": "Gotlands län",
+      "counts": {
+        "ja": 13,
+        "nej": 4,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0855286184126",
+      "name": "Jessica Rodén",
+      "party": "S",
+      "constituency": "Västra Götalands läns södra",
+      "counts": {
+        "ja": 15,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 17,
+      "present": 17,
+      "attendance": 1
+    },
+    {
+      "rank": 1,
+      "memberId": "0822010116020",
+      "name": "Jim Svensk Larm",
+      "party": "S",
+      "constituency": "Gävleborgs län",
       "counts": {
         "ja": 14,
         "nej": 2,
@@ -1495,482 +1959,18 @@
     },
     {
       "rank": 1,
-      "memberId": "0653904370212",
-      "name": "Fredrik Olovsson",
-      "party": "S",
-      "constituency": "Södermanlands län",
-      "counts": {
-        "ja": 15,
-        "nej": 1,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0398471271026",
-      "name": "Frida Tånghag",
-      "party": "V",
-      "constituency": "Göteborgs kommun",
-      "counts": {
-        "ja": 8,
-        "nej": 6,
-        "avstar": 2,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0870629548818",
-      "name": "Gunilla Gomér",
-      "party": "SD",
-      "constituency": "Västra Götalands läns västra",
-      "counts": {
-        "ja": 9,
-        "nej": 7,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0984153507725",
-      "name": "Gustaf Göthberg",
-      "party": "M",
-      "constituency": "Göteborgs kommun",
-      "counts": {
-        "ja": 12,
-        "nej": 4,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "075747847023",
-      "name": "Gustaf Lantz",
-      "party": "S",
-      "constituency": "Uppsala län",
-      "counts": {
-        "ja": 15,
-        "nej": 1,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0411459873625",
-      "name": "Hanna Gunnarsson",
-      "party": "V",
-      "constituency": "Skåne läns södra",
-      "counts": {
-        "ja": 7,
-        "nej": 6,
-        "avstar": 3,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0727756996891",
-      "name": "Hanna Lindqvist",
-      "party": "MP",
-      "constituency": "Skåne läns södra",
-      "counts": {
-        "ja": 6,
-        "nej": 9,
-        "avstar": 1,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0963148100123",
-      "name": "Hanna Netterberg",
-      "party": "M",
-      "constituency": "Hallands län",
-      "counts": {
-        "ja": 12,
-        "nej": 4,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0921977442025",
-      "name": "Hanna Schölander",
-      "party": "L",
-      "constituency": "Hallands län",
-      "counts": {
-        "ja": 12,
-        "nej": 4,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0494242537816",
-      "name": "Hans Eklind",
-      "party": "KD",
-      "constituency": "Örebro län",
-      "counts": {
-        "ja": 12,
-        "nej": 4,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0739249519522",
-      "name": "Hawar Asaiesh",
-      "party": "V",
-      "constituency": "Västmanlands län",
-      "counts": {
-        "ja": 7,
-        "nej": 6,
-        "avstar": 3,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0903081277919",
-      "name": "Helena Vilhelmsson",
-      "party": "C",
-      "constituency": "Örebro län",
-      "counts": {
-        "ja": 15,
-        "nej": 1,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0926214745119",
-      "name": "Heléne Björklund",
-      "party": "S",
-      "constituency": "Blekinge län",
-      "counts": {
-        "ja": 15,
-        "nej": 1,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0682989845822",
-      "name": "Håkan Svenneling",
-      "party": "V",
-      "constituency": "Värmlands län",
-      "counts": {
-        "ja": 7,
-        "nej": 6,
-        "avstar": 3,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0604811710522",
-      "name": "Ida Drougge",
-      "party": "M",
-      "constituency": "Stockholms län",
-      "counts": {
-        "ja": 12,
-        "nej": 4,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0509830681123",
-      "name": "Ida Karkiainen",
-      "party": "S",
-      "constituency": "Norrbottens län",
-      "counts": {
-        "ja": 15,
-        "nej": 1,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0174658004428",
-      "name": "Ida Kors",
-      "party": "SD",
-      "constituency": "Jönköpings län",
-      "counts": {
-        "ja": 9,
-        "nej": 7,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0742703244417",
-      "name": "Ilan De Basso",
-      "party": "S",
-      "constituency": "Jönköpings län",
-      "counts": {
-        "ja": 15,
-        "nej": 1,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0995202822028",
-      "name": "Ilyas Hassan",
-      "party": "V",
-      "constituency": "Stockholms kommun",
-      "counts": {
-        "ja": 10,
-        "nej": 6,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0828001951212",
-      "name": "Ingemar Kihlström",
-      "party": "KD",
-      "constituency": "Västra Götalands läns södra",
-      "counts": {
-        "ja": 12,
-        "nej": 4,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0933340739714",
-      "name": "Ingrid Andreae",
-      "party": "S",
-      "constituency": "Göteborgs kommun",
-      "counts": {
-        "ja": 15,
-        "nej": 1,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0506482805418",
-      "name": "Isak From",
-      "party": "S",
-      "constituency": "Västerbottens län",
-      "counts": {
-        "ja": 15,
-        "nej": 1,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0184968091618",
-      "name": "Jan Riise",
-      "party": "MP",
-      "constituency": "Hallands län",
-      "counts": {
-        "ja": 6,
-        "nej": 9,
-        "avstar": 1,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0111528589028",
-      "name": "Jennie Bergius Eriksson",
-      "party": "M",
-      "constituency": "Västra Götalands läns norra",
-      "counts": {
-        "ja": 12,
-        "nej": 4,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0339894357417",
-      "name": "Jennie Nilsson",
-      "party": "S",
-      "constituency": "Hallands län",
-      "counts": {
-        "ja": 15,
-        "nej": 1,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "041849602329",
-      "name": "Jennifer Merelaid Hankins",
-      "party": "V",
-      "constituency": "Göteborgs kommun",
-      "counts": {
-        "ja": 7,
-        "nej": 6,
-        "avstar": 3,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0250583732424",
-      "name": "Jesper Skalberg Karlsson",
-      "party": "M",
-      "constituency": "Gotlands län",
-      "counts": {
-        "ja": 12,
-        "nej": 4,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0855286184126",
-      "name": "Jessica Rodén",
-      "party": "S",
-      "constituency": "Västra Götalands läns södra",
-      "counts": {
-        "ja": 15,
-        "nej": 1,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 16,
-      "present": 16,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
-      "memberId": "0822010116020",
-      "name": "Jim Svensk Larm",
-      "party": "S",
-      "constituency": "Gävleborgs län",
-      "counts": {
-        "ja": 14,
-        "nej": 1,
-        "avstar": 0,
-        "franvarande": 0
-      },
-      "eligible": 15,
-      "present": 15,
-      "attendance": 1
-    },
-    {
-      "rank": 1,
       "memberId": "0737666060225",
       "name": "Joakim Järrebring",
       "party": "S",
       "constituency": "Västra Götalands läns västra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1981,12 +1981,12 @@
       "constituency": "Malmö kommun",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -1996,13 +1996,13 @@
       "party": "M",
       "constituency": "Stockholms län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2012,13 +2012,13 @@
       "party": "L",
       "constituency": "Stockholms kommun",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2029,12 +2029,12 @@
       "constituency": "Östergötlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2046,11 +2046,11 @@
       "counts": {
         "ja": 9,
         "nej": 6,
-        "avstar": 1,
+        "avstar": 2,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2061,12 +2061,12 @@
       "constituency": "Jönköpings län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2076,13 +2076,13 @@
       "party": "M",
       "constituency": "Västra Götalands läns västra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2092,13 +2092,13 @@
       "party": "M",
       "constituency": "Östergötlands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2110,11 +2110,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2126,11 +2126,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2141,12 +2141,12 @@
       "constituency": "Västmanlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2157,12 +2157,12 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 7,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2173,12 +2173,12 @@
       "constituency": "Västra Götalands läns norra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2190,11 +2190,11 @@
       "counts": {
         "ja": 5,
         "nej": 4,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 9,
-      "present": 9,
+      "eligible": 10,
+      "present": 10,
       "attendance": 1
     },
     {
@@ -2206,11 +2206,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2221,12 +2221,12 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2236,13 +2236,13 @@
       "party": "M",
       "constituency": "Västernorrlands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2253,12 +2253,12 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2269,12 +2269,12 @@
       "constituency": "Jämtlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2284,13 +2284,13 @@
       "party": "M",
       "constituency": "Stockholms län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2301,12 +2301,12 @@
       "constituency": "Örebro län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2318,11 +2318,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2333,12 +2333,12 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2349,12 +2349,12 @@
       "constituency": "Västra Götalands läns västra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2364,13 +2364,13 @@
       "party": "M",
       "constituency": "Dalarnas län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2382,11 +2382,11 @@
       "counts": {
         "ja": 15,
         "nej": 1,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2398,11 +2398,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2412,13 +2412,13 @@
       "party": "KD",
       "constituency": "Värmlands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2428,13 +2428,13 @@
       "party": "M",
       "constituency": "Stockholms kommun",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2444,13 +2444,13 @@
       "party": "M",
       "constituency": "Gävleborgs län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2461,12 +2461,12 @@
       "constituency": "Dalarnas län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2476,13 +2476,13 @@
       "party": "M",
       "constituency": "Skåne läns norra och östra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2492,13 +2492,13 @@
       "party": "L",
       "constituency": "Malmö kommun",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2509,12 +2509,12 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2524,13 +2524,13 @@
       "party": "M",
       "constituency": "Stockholms län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 3,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 15,
-      "present": 15,
+      "eligible": 16,
+      "present": 16,
       "attendance": 1
     },
     {
@@ -2541,12 +2541,12 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2557,12 +2557,12 @@
       "constituency": "Göteborgs kommun",
       "counts": {
         "ja": 6,
-        "nej": 9,
+        "nej": 10,
         "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2574,11 +2574,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2588,13 +2588,13 @@
       "party": "KD",
       "constituency": "Gävleborgs län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2605,12 +2605,12 @@
       "constituency": "Skåne läns norra och östra",
       "counts": {
         "ja": 7,
-        "nej": 7,
+        "nej": 8,
         "avstar": 2,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2621,12 +2621,12 @@
       "constituency": "Gävleborgs län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2654,11 +2654,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2668,13 +2668,13 @@
       "party": "M",
       "constituency": "Värmlands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2684,13 +2684,13 @@
       "party": "M",
       "constituency": "Stockholms kommun",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2700,13 +2700,13 @@
       "party": "L",
       "constituency": "Stockholms län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2717,12 +2717,12 @@
       "constituency": "Västra Götalands läns norra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2734,11 +2734,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2748,13 +2748,13 @@
       "party": "M",
       "constituency": "Östergötlands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2764,13 +2764,13 @@
       "party": "C",
       "constituency": "Skåne läns västra",
       "counts": {
-        "ja": 15,
+        "ja": 16,
         "nej": 1,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2780,13 +2780,13 @@
       "party": "KD",
       "constituency": "Västra Götalands läns norra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2797,12 +2797,12 @@
       "constituency": "Blekinge län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2812,13 +2812,13 @@
       "party": "KD",
       "constituency": "Östergötlands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2830,11 +2830,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2844,13 +2844,13 @@
       "party": "M",
       "constituency": "Värmlands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2861,12 +2861,12 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 8,
-        "nej": 6,
+        "nej": 7,
         "avstar": 2,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2877,12 +2877,12 @@
       "constituency": "Västernorrlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2893,12 +2893,12 @@
       "constituency": "Västerbottens län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2909,12 +2909,12 @@
       "constituency": "Östergötlands län",
       "counts": {
         "ja": 7,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2925,12 +2925,12 @@
       "constituency": "Västra Götalands läns östra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2941,12 +2941,12 @@
       "constituency": "Skåne läns västra",
       "counts": {
         "ja": 6,
-        "nej": 9,
+        "nej": 10,
         "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2957,12 +2957,12 @@
       "constituency": "Kalmar län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2972,13 +2972,13 @@
       "party": "L",
       "constituency": "Stockholms län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -2988,13 +2988,13 @@
       "party": "M",
       "constituency": "Stockholms län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3004,13 +3004,13 @@
       "party": "L",
       "constituency": "Skåne läns norra och östra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3020,13 +3020,13 @@
       "party": "M",
       "constituency": "Kalmar län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3037,12 +3037,12 @@
       "constituency": "Dalarnas län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3052,13 +3052,13 @@
       "party": "M",
       "constituency": "Göteborgs kommun",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3069,12 +3069,12 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3085,12 +3085,12 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3100,13 +3100,13 @@
       "party": "KD",
       "constituency": "Skåne läns norra och östra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3118,11 +3118,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3132,13 +3132,13 @@
       "party": "L",
       "constituency": "Stockholms kommun",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3150,11 +3150,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3165,12 +3165,12 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3180,13 +3180,13 @@
       "party": "C",
       "constituency": "Södermanlands län",
       "counts": {
-        "ja": 15,
+        "ja": 16,
         "nej": 1,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3198,11 +3198,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3213,12 +3213,12 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3228,13 +3228,13 @@
       "party": "M",
       "constituency": "Östergötlands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3245,12 +3245,12 @@
       "constituency": "Örebro län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3260,13 +3260,13 @@
       "party": "M",
       "constituency": "Jönköpings län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3278,11 +3278,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3292,13 +3292,13 @@
       "party": "M",
       "constituency": "Skåne läns västra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3310,11 +3310,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3325,12 +3325,12 @@
       "constituency": "Göteborgs kommun",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3340,13 +3340,13 @@
       "party": "M",
       "constituency": "Norrbottens län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3358,11 +3358,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3373,12 +3373,12 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3388,13 +3388,13 @@
       "party": "M",
       "constituency": "Stockholms kommun",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3405,12 +3405,12 @@
       "constituency": "Västra Götalands läns norra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3421,12 +3421,12 @@
       "constituency": "Värmlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3436,13 +3436,13 @@
       "party": "M",
       "constituency": "Västmanlands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3454,11 +3454,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3468,13 +3468,13 @@
       "party": "KD",
       "constituency": "Uppsala län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3486,11 +3486,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3501,12 +3501,12 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3517,12 +3517,12 @@
       "constituency": "Södermanlands län",
       "counts": {
         "ja": 6,
-        "nej": 9,
+        "nej": 10,
         "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3533,12 +3533,12 @@
       "constituency": "Kronobergs län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3549,12 +3549,12 @@
       "constituency": "Skåne läns södra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3565,12 +3565,12 @@
       "constituency": "Östergötlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3581,12 +3581,12 @@
       "constituency": "Dalarnas län",
       "counts": {
         "ja": 5,
-        "nej": 10,
+        "nej": 11,
         "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3597,12 +3597,12 @@
       "constituency": "Skåne läns västra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3629,12 +3629,12 @@
       "constituency": "Örebro län",
       "counts": {
         "ja": 7,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3644,13 +3644,13 @@
       "party": "M",
       "constituency": "Hallands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3660,13 +3660,13 @@
       "party": "C",
       "constituency": "Malmö kommun",
       "counts": {
-        "ja": 15,
+        "ja": 16,
         "nej": 1,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3677,12 +3677,12 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 5,
-        "nej": 9,
+        "nej": 10,
         "avstar": 2,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3693,12 +3693,12 @@
       "constituency": "Västerbottens län",
       "counts": {
         "ja": 6,
-        "nej": 9,
+        "nej": 10,
         "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3709,12 +3709,12 @@
       "constituency": "Skåne läns västra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3724,13 +3724,13 @@
       "party": "M",
       "constituency": "Kronobergs län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3740,13 +3740,13 @@
       "party": "M",
       "constituency": "Kalmar län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3758,11 +3758,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3772,13 +3772,13 @@
       "party": "M",
       "constituency": "Örebro län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3790,11 +3790,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3804,13 +3804,13 @@
       "party": "L",
       "constituency": "Östergötlands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3820,13 +3820,13 @@
       "party": "KD",
       "constituency": "Södermanlands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3838,11 +3838,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3853,12 +3853,12 @@
       "constituency": "Skåne läns norra och östra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3870,11 +3870,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3885,12 +3885,12 @@
       "constituency": "Västernorrlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3901,12 +3901,12 @@
       "constituency": "Dalarnas län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3916,13 +3916,13 @@
       "party": "M",
       "constituency": "Malmö kommun",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3933,12 +3933,12 @@
       "constituency": "Värmlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3949,12 +3949,12 @@
       "constituency": "Västra Götalands läns södra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3966,11 +3966,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3980,13 +3980,13 @@
       "party": "L",
       "constituency": "Göteborgs kommun",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -3996,13 +3996,13 @@
       "party": "C",
       "constituency": "Stockholms län",
       "counts": {
-        "ja": 15,
+        "ja": 16,
         "nej": 1,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4013,12 +4013,12 @@
       "constituency": "Östergötlands län",
       "counts": {
         "ja": 6,
-        "nej": 9,
+        "nej": 10,
         "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4030,11 +4030,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4045,12 +4045,12 @@
       "constituency": "Jönköpings län",
       "counts": {
         "ja": 6,
-        "nej": 9,
+        "nej": 10,
         "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4061,12 +4061,12 @@
       "constituency": "Göteborgs kommun",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4077,12 +4077,12 @@
       "constituency": "Kronobergs län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4094,11 +4094,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4108,13 +4108,13 @@
       "party": "L",
       "constituency": "Västmanlands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4126,11 +4126,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4141,12 +4141,12 @@
       "constituency": "Norrbottens län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4157,12 +4157,12 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 6,
-        "nej": 7,
+        "nej": 8,
         "avstar": 3,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4172,13 +4172,13 @@
       "party": "M",
       "constituency": "Hallands län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4189,12 +4189,12 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4205,12 +4205,12 @@
       "constituency": "Södermanlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4221,12 +4221,12 @@
       "constituency": "Värmlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4236,13 +4236,13 @@
       "party": "M",
       "constituency": "Stockholms kommun",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4252,13 +4252,13 @@
       "party": "M",
       "constituency": "Uppsala län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4268,13 +4268,13 @@
       "party": "M",
       "constituency": "Västra Götalands läns östra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4284,13 +4284,13 @@
       "party": "C",
       "constituency": "Skåne läns södra",
       "counts": {
-        "ja": 15,
+        "ja": 16,
         "nej": 1,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4300,13 +4300,13 @@
       "party": "M",
       "constituency": "Jönköpings län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4317,12 +4317,12 @@
       "constituency": "Östergötlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4333,12 +4333,12 @@
       "constituency": "Västra Götalands läns östra",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4364,13 +4364,13 @@
       "party": "M",
       "constituency": "Kronobergs län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4382,11 +4382,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4397,12 +4397,12 @@
       "constituency": "Uppsala län",
       "counts": {
         "ja": 7,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4414,11 +4414,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4428,13 +4428,13 @@
       "party": "M",
       "constituency": "Malmö kommun",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4444,13 +4444,13 @@
       "party": "M",
       "constituency": "Västra Götalands läns södra",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4460,13 +4460,13 @@
       "party": "C",
       "constituency": "Västra Götalands läns östra",
       "counts": {
-        "ja": 15,
+        "ja": 16,
         "nej": 1,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4477,12 +4477,12 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 6,
-        "nej": 9,
+        "nej": 10,
         "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4493,12 +4493,12 @@
       "constituency": "Skåne läns västra",
       "counts": {
         "ja": 7,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4508,13 +4508,13 @@
       "party": "KD",
       "constituency": "Västerbottens län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4526,11 +4526,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4540,13 +4540,13 @@
       "party": "M",
       "constituency": "Gävleborgs län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4556,13 +4556,13 @@
       "party": "L",
       "constituency": "Örebro län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4574,11 +4574,11 @@
       "counts": {
         "ja": 9,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4589,12 +4589,12 @@
       "constituency": "Uppsala län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4605,12 +4605,12 @@
       "constituency": "Malmö kommun",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4621,12 +4621,12 @@
       "constituency": "Uppsala län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4636,13 +4636,13 @@
       "party": "M",
       "constituency": "Blekinge län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4653,12 +4653,12 @@
       "constituency": "Västmanlands län",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4669,12 +4669,12 @@
       "constituency": "Södermanlands län",
       "counts": {
         "ja": 14,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 15,
-      "present": 15,
+      "eligible": 16,
+      "present": 16,
       "attendance": 1
     },
     {
@@ -4685,12 +4685,12 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 6,
-        "nej": 9,
+        "nej": 10,
         "avstar": 1,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     },
     {
@@ -4701,13 +4701,13 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 5,
-        "nej": 9,
+        "nej": 10,
         "avstar": 1,
         "franvarande": 1
       },
-      "eligible": 16,
-      "present": 15,
-      "attendance": 0.9375
+      "eligible": 17,
+      "present": 16,
+      "attendance": 0.9411764705882353
     },
     {
       "rank": 294,
@@ -4717,13 +4717,13 @@
       "constituency": "Uppsala län",
       "counts": {
         "ja": 14,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 1
       },
-      "eligible": 16,
-      "present": 15,
-      "attendance": 0.9375
+      "eligible": 17,
+      "present": 16,
+      "attendance": 0.9411764705882353
     },
     {
       "rank": 294,
@@ -4733,13 +4733,13 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 4,
-        "nej": 10,
+        "nej": 11,
         "avstar": 1,
         "franvarande": 1
       },
-      "eligible": 16,
-      "present": 15,
-      "attendance": 0.9375
+      "eligible": 17,
+      "present": 16,
+      "attendance": 0.9411764705882353
     },
     {
       "rank": 294,
@@ -4749,13 +4749,13 @@
       "constituency": "Uppsala län",
       "counts": {
         "ja": 6,
-        "nej": 8,
+        "nej": 9,
         "avstar": 1,
         "franvarande": 1
       },
-      "eligible": 16,
-      "present": 15,
-      "attendance": 0.9375
+      "eligible": 17,
+      "present": 16,
+      "attendance": 0.9411764705882353
     },
     {
       "rank": 294,
@@ -4765,13 +4765,13 @@
       "constituency": "Västra Götalands läns västra",
       "counts": {
         "ja": 5,
-        "nej": 9,
+        "nej": 10,
         "avstar": 1,
         "franvarande": 1
       },
-      "eligible": 16,
-      "present": 15,
-      "attendance": 0.9375
+      "eligible": 17,
+      "present": 16,
+      "attendance": 0.9411764705882353
     },
     {
       "rank": 294,
@@ -4780,14 +4780,14 @@
       "party": "KD",
       "constituency": "Göteborgs kommun",
       "counts": {
-        "ja": 11,
+        "ja": 12,
         "nej": 4,
         "avstar": 0,
         "franvarande": 1
       },
-      "eligible": 16,
-      "present": 15,
-      "attendance": 0.9375
+      "eligible": 17,
+      "present": 16,
+      "attendance": 0.9411764705882353
     },
     {
       "rank": 294,
@@ -4796,14 +4796,14 @@
       "party": "L",
       "constituency": "Uppsala län",
       "counts": {
-        "ja": 11,
+        "ja": 12,
         "nej": 4,
         "avstar": 0,
         "franvarande": 1
       },
-      "eligible": 16,
-      "present": 15,
-      "attendance": 0.9375
+      "eligible": 17,
+      "present": 16,
+      "attendance": 0.9411764705882353
     },
     {
       "rank": 294,
@@ -4814,12 +4814,12 @@
       "counts": {
         "ja": 8,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 1
       },
-      "eligible": 16,
-      "present": 15,
-      "attendance": 0.9375
+      "eligible": 17,
+      "present": 16,
+      "attendance": 0.9411764705882353
     },
     {
       "rank": 294,
@@ -4829,13 +4829,13 @@
       "constituency": "Södermanlands län",
       "counts": {
         "ja": 6,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 1
       },
-      "eligible": 16,
-      "present": 15,
-      "attendance": 0.9375
+      "eligible": 17,
+      "present": 16,
+      "attendance": 0.9411764705882353
     },
     {
       "rank": 294,
@@ -4845,13 +4845,13 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 6,
-        "nej": 6,
+        "nej": 7,
         "avstar": 3,
         "franvarande": 1
       },
-      "eligible": 16,
-      "present": 15,
-      "attendance": 0.9375
+      "eligible": 17,
+      "present": 16,
+      "attendance": 0.9411764705882353
     },
     {
       "rank": 294,
@@ -4862,12 +4862,12 @@
       "counts": {
         "ja": 8,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 1
       },
-      "eligible": 16,
-      "present": 15,
-      "attendance": 0.9375
+      "eligible": 17,
+      "present": 16,
+      "attendance": 0.9411764705882353
     },
     {
       "rank": 294,
@@ -4876,14 +4876,14 @@
       "party": "M",
       "constituency": "Örebro län",
       "counts": {
-        "ja": 11,
+        "ja": 12,
         "nej": 4,
         "avstar": 0,
         "franvarande": 1
       },
-      "eligible": 16,
-      "present": 15,
-      "attendance": 0.9375
+      "eligible": 17,
+      "present": 16,
+      "attendance": 0.9411764705882353
     },
     {
       "rank": 294,
@@ -4892,14 +4892,14 @@
       "party": "C",
       "constituency": "Dalarnas län",
       "counts": {
-        "ja": 14,
+        "ja": 15,
         "nej": 1,
         "avstar": 0,
         "franvarande": 1
       },
-      "eligible": 16,
-      "present": 15,
-      "attendance": 0.9375
+      "eligible": 17,
+      "present": 16,
+      "attendance": 0.9411764705882353
     },
     {
       "rank": 307,
@@ -4910,12 +4910,12 @@
       "counts": {
         "ja": 8,
         "nej": 6,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 2
       },
-      "eligible": 16,
-      "present": 14,
-      "attendance": 0.875
+      "eligible": 17,
+      "present": 15,
+      "attendance": 0.8823529411764706
     },
     {
       "rank": 307,
@@ -4924,14 +4924,14 @@
       "party": "KD",
       "constituency": "Kalmar län",
       "counts": {
-        "ja": 10,
+        "ja": 11,
         "nej": 4,
         "avstar": 0,
         "franvarande": 2
       },
-      "eligible": 16,
-      "present": 14,
-      "attendance": 0.875
+      "eligible": 17,
+      "present": 15,
+      "attendance": 0.8823529411764706
     },
     {
       "rank": 307,
@@ -4940,14 +4940,14 @@
       "party": "KD",
       "constituency": "Hallands län",
       "counts": {
-        "ja": 10,
+        "ja": 11,
         "nej": 4,
         "avstar": 0,
         "franvarande": 2
       },
-      "eligible": 16,
-      "present": 14,
-      "attendance": 0.875
+      "eligible": 17,
+      "present": 15,
+      "attendance": 0.8823529411764706
     },
     {
       "rank": 307,
@@ -4956,14 +4956,14 @@
       "party": "KD",
       "constituency": "Västra Götalands läns västra",
       "counts": {
-        "ja": 10,
+        "ja": 11,
         "nej": 4,
         "avstar": 0,
         "franvarande": 2
       },
-      "eligible": 16,
-      "present": 14,
-      "attendance": 0.875
+      "eligible": 17,
+      "present": 15,
+      "attendance": 0.8823529411764706
     },
     {
       "rank": 307,
@@ -4973,13 +4973,13 @@
       "constituency": "Dalarnas län",
       "counts": {
         "ja": 7,
-        "nej": 4,
+        "nej": 5,
         "avstar": 3,
         "franvarande": 2
       },
-      "eligible": 16,
-      "present": 14,
-      "attendance": 0.875
+      "eligible": 17,
+      "present": 15,
+      "attendance": 0.8823529411764706
     },
     {
       "rank": 312,
@@ -4989,13 +4989,13 @@
       "constituency": "Göteborgs kommun",
       "counts": {
         "ja": 5,
-        "nej": 7,
+        "nej": 8,
         "avstar": 1,
         "franvarande": 3
       },
-      "eligible": 16,
-      "present": 13,
-      "attendance": 0.8125
+      "eligible": 17,
+      "present": 14,
+      "attendance": 0.8235294117647058
     },
     {
       "rank": 312,
@@ -5004,14 +5004,14 @@
       "party": "M",
       "constituency": "Stockholms län",
       "counts": {
-        "ja": 9,
+        "ja": 10,
         "nej": 4,
         "avstar": 0,
         "franvarande": 3
       },
-      "eligible": 16,
-      "present": 13,
-      "attendance": 0.8125
+      "eligible": 17,
+      "present": 14,
+      "attendance": 0.8235294117647058
     },
     {
       "rank": 312,
@@ -5020,14 +5020,14 @@
       "party": "C",
       "constituency": "Västerbottens län",
       "counts": {
-        "ja": 12,
+        "ja": 13,
         "nej": 1,
         "avstar": 0,
         "franvarande": 3
       },
-      "eligible": 16,
-      "present": 13,
-      "attendance": 0.8125
+      "eligible": 17,
+      "present": 14,
+      "attendance": 0.8235294117647058
     },
     {
       "rank": 312,
@@ -5038,12 +5038,12 @@
       "counts": {
         "ja": 6,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 3
       },
-      "eligible": 16,
-      "present": 13,
-      "attendance": 0.8125
+      "eligible": 17,
+      "present": 14,
+      "attendance": 0.8235294117647058
     },
     {
       "rank": 312,
@@ -5052,14 +5052,14 @@
       "party": "KD",
       "constituency": "Stockholms län",
       "counts": {
-        "ja": 9,
+        "ja": 10,
         "nej": 4,
         "avstar": 0,
         "franvarande": 3
       },
-      "eligible": 16,
-      "present": 13,
-      "attendance": 0.8125
+      "eligible": 17,
+      "present": 14,
+      "attendance": 0.8235294117647058
     },
     {
       "rank": 317,
@@ -5068,14 +5068,14 @@
       "party": "M",
       "constituency": "Stockholms län",
       "counts": {
-        "ja": 6,
+        "ja": 7,
         "nej": 2,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5085,13 +5085,13 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 4,
-        "nej": 4,
+        "nej": 5,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5101,13 +5101,13 @@
       "constituency": "Malmö kommun",
       "counts": {
         "ja": 4,
-        "nej": 4,
+        "nej": 5,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5116,14 +5116,14 @@
       "party": "M",
       "constituency": "Västra Götalands läns norra",
       "counts": {
-        "ja": 6,
+        "ja": 7,
         "nej": 2,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5132,14 +5132,14 @@
       "party": "L",
       "constituency": "Skåne läns södra",
       "counts": {
-        "ja": 6,
+        "ja": 7,
         "nej": 2,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5148,14 +5148,14 @@
       "party": "M",
       "constituency": "Stockholms kommun",
       "counts": {
-        "ja": 6,
+        "ja": 7,
         "nej": 2,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5165,13 +5165,13 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 4,
-        "nej": 4,
+        "nej": 5,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5181,13 +5181,13 @@
       "constituency": "Örebro län",
       "counts": {
         "ja": 7,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5197,13 +5197,13 @@
       "constituency": "Östergötlands län",
       "counts": {
         "ja": 7,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5212,14 +5212,14 @@
       "party": "C",
       "constituency": "Jönköpings län",
       "counts": {
-        "ja": 7,
+        "ja": 8,
         "nej": 1,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5230,12 +5230,12 @@
       "counts": {
         "ja": 4,
         "nej": 4,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5246,12 +5246,12 @@
       "counts": {
         "ja": 4,
         "nej": 4,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5262,12 +5262,12 @@
       "counts": {
         "ja": 4,
         "nej": 4,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5277,13 +5277,13 @@
       "constituency": "Göteborgs kommun",
       "counts": {
         "ja": 7,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5293,13 +5293,13 @@
       "constituency": "Kalmar län",
       "counts": {
         "ja": 7,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5308,14 +5308,14 @@
       "party": "M",
       "constituency": "Norrbottens län",
       "counts": {
-        "ja": 6,
+        "ja": 7,
         "nej": 2,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5324,14 +5324,14 @@
       "party": "KD",
       "constituency": "Västernorrlands län",
       "counts": {
-        "ja": 6,
+        "ja": 7,
         "nej": 2,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5341,13 +5341,13 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 7,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5356,14 +5356,14 @@
       "party": "KD",
       "constituency": "Dalarnas län",
       "counts": {
-        "ja": 6,
+        "ja": 7,
         "nej": 2,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5374,12 +5374,12 @@
       "counts": {
         "ja": 4,
         "nej": 4,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5389,13 +5389,13 @@
       "constituency": "Skåne läns västra",
       "counts": {
         "ja": 7,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5406,12 +5406,12 @@
       "counts": {
         "ja": 4,
         "nej": 4,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5421,13 +5421,13 @@
       "constituency": "Gävleborgs län",
       "counts": {
         "ja": 7,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5438,12 +5438,12 @@
       "counts": {
         "ja": 4,
         "nej": 4,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 317,
@@ -5453,13 +5453,13 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 7,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 16,
-      "present": 8,
-      "attendance": 0.5
+      "eligible": 17,
+      "present": 9,
+      "attendance": 0.5294117647058824
     },
     {
       "rank": 342,
@@ -5468,14 +5468,14 @@
       "party": "M",
       "constituency": "Västerbottens län",
       "counts": {
-        "ja": 5,
+        "ja": 6,
         "nej": 2,
         "avstar": 0,
         "franvarande": 9
       },
-      "eligible": 16,
-      "present": 7,
-      "attendance": 0.4375
+      "eligible": 17,
+      "present": 8,
+      "attendance": 0.47058823529411764
     },
     {
       "rank": 342,
@@ -5484,14 +5484,14 @@
       "party": "M",
       "constituency": "Stockholms län",
       "counts": {
-        "ja": 5,
+        "ja": 6,
         "nej": 2,
         "avstar": 0,
         "franvarande": 9
       },
-      "eligible": 16,
-      "present": 7,
-      "attendance": 0.4375
+      "eligible": 17,
+      "present": 8,
+      "attendance": 0.47058823529411764
     },
     {
       "rank": 342,
@@ -5501,13 +5501,13 @@
       "constituency": "Stockholms kommun",
       "counts": {
         "ja": 3,
-        "nej": 4,
+        "nej": 5,
         "avstar": 0,
         "franvarande": 9
       },
-      "eligible": 16,
-      "present": 7,
-      "attendance": 0.4375
+      "eligible": 17,
+      "present": 8,
+      "attendance": 0.47058823529411764
     },
     {
       "rank": 342,
@@ -5516,14 +5516,14 @@
       "party": "L",
       "constituency": "Skåne läns västra",
       "counts": {
-        "ja": 5,
+        "ja": 6,
         "nej": 2,
         "avstar": 0,
         "franvarande": 9
       },
-      "eligible": 16,
-      "present": 7,
-      "attendance": 0.4375
+      "eligible": 17,
+      "present": 8,
+      "attendance": 0.47058823529411764
     },
     {
       "rank": 342,
@@ -5533,29 +5533,13 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 6,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 9
       },
-      "eligible": 16,
-      "present": 7,
-      "attendance": 0.4375
-    },
-    {
-      "rank": 342,
-      "memberId": "0112333043027",
-      "name": "Rasmus Giertz",
-      "party": "SD",
-      "constituency": "Dalarnas län",
-      "counts": {
-        "ja": 4,
-        "nej": 3,
-        "avstar": 0,
-        "franvarande": 9
-      },
-      "eligible": 16,
-      "present": 7,
-      "attendance": 0.4375
+      "eligible": 17,
+      "present": 8,
+      "attendance": 0.47058823529411764
     },
     {
       "rank": 342,
@@ -5566,12 +5550,12 @@
       "counts": {
         "ja": 6,
         "nej": 1,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 9
       },
-      "eligible": 16,
-      "present": 7,
-      "attendance": 0.4375
+      "eligible": 17,
+      "present": 8,
+      "attendance": 0.47058823529411764
     },
     {
       "rank": 342,
@@ -5581,13 +5565,13 @@
       "constituency": "Gävleborgs län",
       "counts": {
         "ja": 3,
-        "nej": 4,
+        "nej": 5,
         "avstar": 0,
         "franvarande": 9
       },
-      "eligible": 16,
-      "present": 7,
-      "attendance": 0.4375
+      "eligible": 17,
+      "present": 8,
+      "attendance": 0.47058823529411764
     },
     {
       "rank": 342,
@@ -5597,13 +5581,29 @@
       "constituency": "Stockholms län",
       "counts": {
         "ja": 6,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 9
       },
-      "eligible": 16,
+      "eligible": 17,
+      "present": 8,
+      "attendance": 0.47058823529411764
+    },
+    {
+      "rank": 350,
+      "memberId": "0112333043027",
+      "name": "Rasmus Giertz",
+      "party": "SD",
+      "constituency": "Dalarnas län",
+      "counts": {
+        "ja": 4,
+        "nej": 3,
+        "avstar": 0,
+        "franvarande": 10
+      },
+      "eligible": 17,
       "present": 7,
-      "attendance": 0.4375
+      "attendance": 0.4117647058823529
     },
     {
       "rank": 351,
@@ -5612,14 +5612,14 @@
       "party": "C",
       "constituency": "Stockholms kommun",
       "counts": {
-        "ja": 4,
+        "ja": 5,
         "nej": 1,
         "avstar": 0,
         "franvarande": 11
       },
-      "eligible": 16,
-      "present": 5,
-      "attendance": 0.3125
+      "eligible": 17,
+      "present": 6,
+      "attendance": 0.35294117647058826
     },
     {
       "rank": 352,
@@ -5628,14 +5628,14 @@
       "party": "M",
       "constituency": "Stockholms län",
       "counts": {
-        "ja": 0,
+        "ja": 1,
         "nej": 1,
         "avstar": 0,
         "franvarande": 8
       },
-      "eligible": 9,
-      "present": 1,
-      "attendance": 0.1111111111111111
+      "eligible": 10,
+      "present": 2,
+      "attendance": 0.2
     }
   ],
   "belowThreshold": [

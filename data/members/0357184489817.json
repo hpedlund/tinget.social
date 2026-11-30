@@ -13,12 +13,12 @@
     "counts": {
       "ja": 8,
       "nej": 7,
-      "avstar": 0,
+      "avstar": 1,
       "franvarande": 1
     },
-    "eligible": 16,
-    "present": 15,
-    "attendance": 0.9375
+    "eligible": 17,
+    "present": 16,
+    "attendance": 0.9411764705882353
   },
   "byRiksmote": [
     {
@@ -26,12 +26,12 @@
       "counts": {
         "ja": 8,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 1
       },
-      "eligible": 16,
-      "present": 15,
-      "attendance": 0.9375
+      "eligible": 17,
+      "present": 16,
+      "attendance": 0.9411764705882353
     }
   ],
   "periods": [
@@ -41,12 +41,12 @@
       "counts": {
         "ja": 8,
         "nej": 7,
-        "avstar": 0,
+        "avstar": 1,
         "franvarande": 1
       },
-      "eligible": 16,
-      "present": 15,
-      "attendance": 0.9375
+      "eligible": 17,
+      "present": 16,
+      "attendance": 0.9411764705882353
     }
   ],
   "missedVoteIds": [

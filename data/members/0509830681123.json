@@ -12,13 +12,13 @@
   "total": {
     "counts": {
       "ja": 1247,
-      "nej": 922,
+      "nej": 923,
       "avstar": 323,
       "franvarande": 133
     },
-    "eligible": 2625,
-    "present": 2492,
-    "attendance": 0.9493333333333334
+    "eligible": 2626,
+    "present": 2493,
+    "attendance": 0.9493526275704494
   },
   "byRiksmote": [
     {
@@ -73,12 +73,12 @@
       "riksmote": "2026/27",
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     }
   ],
@@ -153,12 +153,12 @@
       "rank": 1,
       "counts": {
         "ja": 15,
-        "nej": 1,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
-      "eligible": 16,
-      "present": 16,
+      "eligible": 17,
+      "present": 17,
       "attendance": 1
     }
   ],
