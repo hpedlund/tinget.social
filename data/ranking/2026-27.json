@@ -375,13 +375,13 @@
     },
     {
       "rank": 1,
-      "memberId": "0985426914829",
-      "name": "Anna Lasses",
-      "party": "C",
-      "constituency": "Stockholms län",
+      "memberId": "0592345073323",
+      "name": "Anna af Sillén",
+      "party": "M",
+      "constituency": "Södermanlands län",
       "counts": {
-        "ja": 15,
-        "nej": 2,
+        "ja": 13,
+        "nej": 4,
         "avstar": 0,
         "franvarande": 0
       },
@@ -391,13 +391,13 @@
     },
     {
       "rank": 1,
-      "memberId": "0592345073323",
-      "name": "Anna Sillén",
-      "party": "M",
-      "constituency": "Södermanlands län",
+      "memberId": "0985426914829",
+      "name": "Anna Lasses",
+      "party": "C",
+      "constituency": "Stockholms län",
       "counts": {
-        "ja": 13,
-        "nej": 4,
+        "ja": 15,
+        "nej": 2,
         "avstar": 0,
         "franvarande": 0
       },
@@ -1768,7 +1768,7 @@
     {
       "rank": 1,
       "memberId": "0742703244417",
-      "name": "Ilan Basso",
+      "name": "Ilan De Basso",
       "party": "S",
       "constituency": "Jönköpings län",
       "counts": {
