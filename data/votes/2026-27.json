@@ -223,6 +223,19 @@
         "avstar": 63,
         "franvarande": 1
       }
+    },
+    {
+      "id": "B3B9CE2C-AA2A-4C52-847C-362DB4C7A6C8",
+      "date": "2026-12-02",
+      "beteckning": "UFöU1",
+      "punkt": 2,
+      "avser": "sakfrågan",
+      "counts": {
+        "ja": 310,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 39
+      }
     }
   ]
 }

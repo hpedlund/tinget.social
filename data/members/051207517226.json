@@ -11,14 +11,14 @@
   "status": "Tjänstgörande riksdagsledamot",
   "total": {
     "counts": {
-      "ja": 335,
+      "ja": 336,
       "nej": 13,
       "avstar": 15,
       "franvarande": 2264
     },
-    "eligible": 2627,
-    "present": 363,
-    "attendance": 0.13818043395508184
+    "eligible": 2628,
+    "present": 364,
+    "attendance": 0.1385083713850837
   },
   "byRiksmote": [
     {
@@ -72,14 +72,14 @@
     {
       "riksmote": "2026/27",
       "counts": {
-        "ja": 4,
+        "ja": 5,
         "nej": 4,
         "avstar": 1,
         "franvarande": 8
       },
-      "eligible": 17,
-      "present": 9,
-      "attendance": 0.5294117647058824
+      "eligible": 18,
+      "present": 10,
+      "attendance": 0.5555555555555556
     }
   ],
   "periods": [
@@ -152,14 +152,14 @@
       "periodId": "2026-27",
       "rank": 317,
       "counts": {
-        "ja": 4,
+        "ja": 5,
         "nej": 4,
         "avstar": 1,
         "franvarande": 8
       },
-      "eligible": 17,
-      "present": 9,
-      "attendance": 0.5294117647058824
+      "eligible": 18,
+      "present": 10,
+      "attendance": 0.5555555555555556
     }
   ],
   "missedVoteIds": [

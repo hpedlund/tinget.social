@@ -889,17 +889,17 @@
           "party": "S",
           "memberCount": 101,
           "counts": {
-            "ja": 1401,
+            "ja": 1490,
             "nej": 199,
             "avstar": 0,
-            "franvarande": 83
+            "franvarande": 93
           },
-          "eligible": 1683,
-          "present": 1600,
-          "attendance": 0.9506833036244801,
+          "eligible": 1782,
+          "present": 1689,
+          "attendance": 0.9478114478114478,
           "rankedMembers": 99,
           "spread": {
-            "min": 0.47058823529411764,
+            "min": 0.5,
             "median": 1,
             "max": 1
           }
@@ -908,17 +908,17 @@
           "party": "M",
           "memberCount": 73,
           "counts": {
-            "ja": 862,
+            "ja": 925,
             "nej": 265,
             "avstar": 1,
-            "franvarande": 62
+            "franvarande": 69
           },
-          "eligible": 1190,
-          "present": 1128,
-          "attendance": 0.9478991596638655,
+          "eligible": 1260,
+          "present": 1191,
+          "attendance": 0.9452380952380952,
           "rankedMembers": 71,
           "spread": {
-            "min": 0.2,
+            "min": 0.18181818181818182,
             "median": 1,
             "max": 1
           }
@@ -927,17 +927,17 @@
           "party": "L",
           "memberCount": 19,
           "counts": {
-            "ja": 233,
+            "ja": 250,
             "nej": 72,
             "avstar": 0,
-            "franvarande": 18
+            "franvarande": 20
           },
-          "eligible": 323,
-          "present": 305,
-          "attendance": 0.9442724458204335,
+          "eligible": 342,
+          "present": 322,
+          "attendance": 0.9415204678362573,
           "rankedMembers": 19,
           "spread": {
-            "min": 0.47058823529411764,
+            "min": 0.4444444444444444,
             "median": 1,
             "max": 1
           }
@@ -946,17 +946,17 @@
           "party": "V",
           "memberCount": 30,
           "counts": {
-            "ja": 201,
+            "ja": 227,
             "nej": 204,
             "avstar": 75,
-            "franvarande": 30
+            "franvarande": 34
           },
-          "eligible": 510,
-          "present": 480,
-          "attendance": 0.9411764705882353,
+          "eligible": 540,
+          "present": 506,
+          "attendance": 0.937037037037037,
           "rankedMembers": 30,
           "spread": {
-            "min": 0.47058823529411764,
+            "min": 0.4444444444444444,
             "median": 1,
             "max": 1
           }
@@ -965,17 +965,17 @@
           "party": "MP",
           "memberCount": 22,
           "counts": {
-            "ja": 121,
+            "ja": 141,
             "nej": 209,
             "avstar": 21,
-            "franvarande": 23
+            "franvarande": 25
           },
-          "eligible": 374,
-          "present": 351,
-          "attendance": 0.9385026737967914,
+          "eligible": 396,
+          "present": 371,
+          "attendance": 0.9368686868686869,
           "rankedMembers": 22,
           "spread": {
-            "min": 0.5294117647058824,
+            "min": 0.5,
             "median": 1,
             "max": 1
           }
@@ -984,17 +984,17 @@
           "party": "SD",
           "memberCount": 64,
           "counts": {
-            "ja": 518,
+            "ja": 572,
             "nej": 409,
             "avstar": 62,
-            "franvarande": 65
+            "franvarande": 73
           },
-          "eligible": 1054,
-          "present": 989,
-          "attendance": 0.9383301707779886,
+          "eligible": 1116,
+          "present": 1043,
+          "attendance": 0.9345878136200717,
           "rankedMembers": 64,
           "spread": {
-            "min": 0.4117647058823529,
+            "min": 0.3888888888888889,
             "median": 1,
             "max": 1
           }
@@ -1003,17 +1003,17 @@
           "party": "KD",
           "memberCount": 22,
           "counts": {
-            "ja": 264,
+            "ja": 283,
             "nej": 84,
             "avstar": 0,
-            "franvarande": 26
+            "franvarande": 29
           },
-          "eligible": 374,
-          "present": 348,
-          "attendance": 0.93048128342246,
+          "eligible": 396,
+          "present": 367,
+          "attendance": 0.9267676767676768,
           "rankedMembers": 22,
           "spread": {
-            "min": 0.5294117647058824,
+            "min": 0.5,
             "median": 1,
             "max": 1
           }
@@ -1022,17 +1022,17 @@
           "party": "C",
           "memberCount": 25,
           "counts": {
-            "ja": 359,
+            "ja": 381,
             "nej": 32,
             "avstar": 2,
-            "franvarande": 32
+            "franvarande": 35
           },
-          "eligible": 425,
-          "present": 393,
-          "attendance": 0.9247058823529412,
+          "eligible": 450,
+          "present": 415,
+          "attendance": 0.9222222222222223,
           "rankedMembers": 25,
           "spread": {
-            "min": 0.35294117647058826,
+            "min": 0.3333333333333333,
             "median": 1,
             "max": 1
           }

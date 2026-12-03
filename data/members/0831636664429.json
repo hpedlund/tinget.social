@@ -14,11 +14,11 @@
       "ja": 1750,
       "nej": 255,
       "avstar": 188,
-      "franvarande": 434
+      "franvarande": 435
     },
-    "eligible": 2627,
+    "eligible": 2628,
     "present": 2193,
-    "attendance": 0.8347925390178911
+    "attendance": 0.8344748858447488
   },
   "byRiksmote": [
     {
@@ -75,11 +75,11 @@
         "ja": 9,
         "nej": 7,
         "avstar": 1,
-        "franvarande": 0
+        "franvarande": 1
       },
-      "eligible": 17,
+      "eligible": 18,
       "present": 17,
-      "attendance": 1
+      "attendance": 0.9444444444444444
     }
   ],
   "periods": [
@@ -150,16 +150,16 @@
     },
     {
       "periodId": "2026-27",
-      "rank": 1,
+      "rank": 275,
       "counts": {
         "ja": 9,
         "nej": 7,
         "avstar": 1,
-        "franvarande": 0
+        "franvarande": 1
       },
-      "eligible": 17,
+      "eligible": 18,
       "present": 17,
-      "attendance": 1
+      "attendance": 0.9444444444444444
     }
   ],
   "missedVoteIds": [
@@ -596,6 +596,7 @@
     "C706AAD7-CDCF-4DA7-93CB-36BAEF5F3009",
     "1EF5A7BC-9995-4658-8977-BBDC90B87B91",
     "A5C1A03A-4413-4DF6-8618-2C3446FA7594",
-    "FC54998B-DAB3-4027-934B-808812094CA2"
+    "FC54998B-DAB3-4027-934B-808812094CA2",
+    "B3B9CE2C-AA2A-4C52-847C-362DB4C7A6C8"
   ]
 }
