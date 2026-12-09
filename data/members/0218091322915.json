@@ -11,42 +11,42 @@
   "status": "Tjänstgörande statsrådsersättare",
   "total": {
     "counts": {
-      "ja": 13,
+      "ja": 15,
       "nej": 4,
       "avstar": 0,
       "franvarande": 1
     },
-    "eligible": 18,
-    "present": 17,
-    "attendance": 0.9444444444444444
+    "eligible": 20,
+    "present": 19,
+    "attendance": 0.95
   },
   "byRiksmote": [
     {
       "riksmote": "2026/27",
       "counts": {
-        "ja": 13,
+        "ja": 15,
         "nej": 4,
         "avstar": 0,
         "franvarande": 1
       },
-      "eligible": 18,
-      "present": 17,
-      "attendance": 0.9444444444444444
+      "eligible": 20,
+      "present": 19,
+      "attendance": 0.95
     }
   ],
   "periods": [
     {
       "periodId": "2026-27",
-      "rank": 275,
+      "rank": 256,
       "counts": {
-        "ja": 13,
+        "ja": 15,
         "nej": 4,
         "avstar": 0,
         "franvarande": 1
       },
-      "eligible": 18,
-      "present": 17,
-      "attendance": 0.9444444444444444
+      "eligible": 20,
+      "present": 19,
+      "attendance": 0.95
     }
   ],
   "missedVoteIds": [

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "Sveriges riksdag",
   "id": "0307835692938",
-  "name": "Emelie Nyman",
+  "name": "Emelie Rossheim",
   "firstName": "Emelie",
   "lastName": "Rossheim",
   "sortName": "Rossheim,Emelie",
@@ -14,11 +14,11 @@
       "ja": 252,
       "nej": 101,
       "avstar": 91,
-      "franvarande": 90
+      "franvarande": 92
     },
-    "eligible": 534,
+    "eligible": 536,
     "present": 444,
-    "attendance": 0.8314606741573034
+    "attendance": 0.8283582089552238
   },
   "byRiksmote": [
     {
@@ -32,6 +32,18 @@
       "eligible": 534,
       "present": 444,
       "attendance": 0.8314606741573034
+    },
+    {
+      "riksmote": "2026/27",
+      "counts": {
+        "ja": 0,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 2
+      },
+      "eligible": 2,
+      "present": 0,
+      "attendance": 0
     }
   ],
   "periods": [
@@ -60,6 +72,19 @@
       "eligible": 534,
       "present": 444,
       "attendance": 0.8314606741573034
+    },
+    {
+      "periodId": "2026-27",
+      "rank": 359,
+      "counts": {
+        "ja": 0,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 2
+      },
+      "eligible": 2,
+      "present": 0,
+      "attendance": 0
     }
   ],
   "missedVoteIds": [
@@ -152,6 +177,8 @@
     "719EDE65-9268-433E-9A30-70E50CF7083B",
     "B36A237F-CB85-4E3D-B192-BC1CB0C42689",
     "B8EF0C9B-07C3-4627-B031-10435FDDC86E",
-    "FF6B2BAF-3F50-4012-ABA1-0303F62FC6A9"
+    "FF6B2BAF-3F50-4012-ABA1-0303F62FC6A9",
+    "2B4AFFA3-88C7-40FE-8A41-2FF843F04239",
+    "D4FE171F-0762-4773-BD03-D1FB4BAD243E"
   ]
 }

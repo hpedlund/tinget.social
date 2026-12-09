@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "source": "Sveriges riksdag",
+  "id": "0195666418121",
+  "name": "Karin Teljstedt",
+  "firstName": "Karin",
+  "lastName": "Teljstedt",
+  "sortName": "Teljstedt,Karin",
+  "party": "KD",
+  "constituency": "Stockholms län",
+  "status": "Tjänstgörande statsrådsersättare",
+  "total": {
+    "counts": {
+      "ja": 0,
+      "nej": 0,
+      "avstar": 0,
+      "franvarande": 2
+    },
+    "eligible": 2,
+    "present": 0,
+    "attendance": 0
+  },
+  "byRiksmote": [
+    {
+      "riksmote": "2026/27",
+      "counts": {
+        "ja": 0,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 2
+      },
+      "eligible": 2,
+      "present": 0,
+      "attendance": 0
+    }
+  ],
+  "periods": [
+    {
+      "periodId": "2026-27",
+      "rank": 359,
+      "counts": {
+        "ja": 0,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 2
+      },
+      "eligible": 2,
+      "present": 0,
+      "attendance": 0
+    }
+  ],
+  "missedVoteIds": [
+    "2B4AFFA3-88C7-40FE-8A41-2FF843F04239",
+    "D4FE171F-0762-4773-BD03-D1FB4BAD243E"
+  ]
+}

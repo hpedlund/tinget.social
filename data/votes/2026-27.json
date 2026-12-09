@@ -236,6 +236,32 @@
         "avstar": 0,
         "franvarande": 39
       }
+    },
+    {
+      "id": "2B4AFFA3-88C7-40FE-8A41-2FF843F04239",
+      "date": "2026-12-09",
+      "beteckning": "FiU1",
+      "punkt": 1,
+      "avser": "sakfrågan",
+      "counts": {
+        "ja": 175,
+        "nej": 136,
+        "avstar": 0,
+        "franvarande": 38
+      }
+    },
+    {
+      "id": "D4FE171F-0762-4773-BD03-D1FB4BAD243E",
+      "date": "2026-12-09",
+      "beteckning": "FiU1",
+      "punkt": 2,
+      "avser": "sakfrågan",
+      "counts": {
+        "ja": 176,
+        "nej": 136,
+        "avstar": 0,
+        "franvarande": 37
+      }
     }
   ]
 }

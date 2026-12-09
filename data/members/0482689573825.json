@@ -12,13 +12,13 @@
   "total": {
     "counts": {
       "ja": 909,
-      "nej": 708,
+      "nej": 710,
       "avstar": 253,
       "franvarande": 386
     },
-    "eligible": 2256,
-    "present": 1870,
-    "attendance": 0.8289007092198581
+    "eligible": 2258,
+    "present": 1872,
+    "attendance": 0.829052258635961
   },
   "byRiksmote": [
     {
@@ -73,13 +73,13 @@
       "riksmote": "2026/27",
       "counts": {
         "ja": 15,
-        "nej": 2,
+        "nej": 4,
         "avstar": 0,
         "franvarande": 1
       },
-      "eligible": 18,
-      "present": 17,
-      "attendance": 0.9444444444444444
+      "eligible": 20,
+      "present": 19,
+      "attendance": 0.95
     }
   ],
   "periods": [
@@ -150,16 +150,16 @@
     },
     {
       "periodId": "2026-27",
-      "rank": 275,
+      "rank": 256,
       "counts": {
         "ja": 15,
-        "nej": 2,
+        "nej": 4,
         "avstar": 0,
         "franvarande": 1
       },
-      "eligible": 18,
-      "present": 17,
-      "attendance": 0.9444444444444444
+      "eligible": 20,
+      "present": 19,
+      "attendance": 0.95
     }
   ],
   "missedVoteIds": [

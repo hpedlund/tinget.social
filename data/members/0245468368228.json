@@ -11,14 +11,14 @@
   "status": "Tjänstgörande ersättare",
   "total": {
     "counts": {
-      "ja": 1878,
+      "ja": 1880,
       "nej": 14,
       "avstar": 1,
       "franvarande": 521
     },
-    "eligible": 2414,
-    "present": 1893,
-    "attendance": 0.7841756420878211
+    "eligible": 2416,
+    "present": 1895,
+    "attendance": 0.7843543046357616
   },
   "byRiksmote": [
     {
@@ -72,14 +72,14 @@
     {
       "riksmote": "2026/27",
       "counts": {
-        "ja": 11,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 3
       },
-      "eligible": 18,
-      "present": 15,
-      "attendance": 0.8333333333333334
+      "eligible": 20,
+      "present": 17,
+      "attendance": 0.85
     }
   ],
   "periods": [
@@ -150,16 +150,16 @@
     },
     {
       "periodId": "2026-27",
-      "rank": 310,
+      "rank": 314,
       "counts": {
-        "ja": 11,
+        "ja": 13,
         "nej": 4,
         "avstar": 0,
         "franvarande": 3
       },
-      "eligible": 18,
-      "present": 15,
-      "attendance": 0.8333333333333334
+      "eligible": 20,
+      "present": 17,
+      "attendance": 0.85
     }
   ],
   "missedVoteIds": [

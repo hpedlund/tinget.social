@@ -3,7 +3,7 @@
   "source": "Sveriges riksdag",
   "sourceUrl": "https://data.riksdagen.se",
   "defaultPeriodId": "2022-2026",
-  "lastVoteDate": "2026-12-02",
+  "lastVoteDate": "2026-12-09",
   "periods": [
     {
       "id": "2022-2026",
@@ -81,10 +81,10 @@
         "2026/27"
       ],
       "complete": false,
-      "totalVotes": 18,
+      "totalVotes": 20,
       "minEligibleVotes": 2,
       "firstVoteDate": "2026-10-15",
-      "lastVoteDate": "2026-12-02"
+      "lastVoteDate": "2026-12-09"
     }
   ]
 }

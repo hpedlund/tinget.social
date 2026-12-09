@@ -111,6 +111,12 @@
       "constituency": "Södermanlands län"
     },
     {
+      "id": "0125036219125",
+      "name": "Nina Larsson",
+      "party": "L",
+      "constituency": "Stockholms län"
+    },
+    {
       "id": "0126797549328",
       "name": "Johan Forssell",
       "party": "M",
@@ -325,6 +331,12 @@
       "name": "Roza Güclü Hedin",
       "party": "S",
       "constituency": "Dalarnas län"
+    },
+    {
+      "id": "0195666418121",
+      "name": "Karin Teljstedt",
+      "party": "KD",
+      "constituency": "Stockholms län"
     },
     {
       "id": "0198917587520",
@@ -790,7 +802,7 @@
     },
     {
       "id": "0307835692938",
-      "name": "Emelie Nyman",
+      "name": "Emelie Rossheim",
       "party": "C",
       "constituency": "Malmö kommun"
     },
@@ -1125,6 +1137,12 @@
       "constituency": "Kronobergs län"
     },
     {
+      "id": "0391856545522",
+      "name": "Patrick Amofah",
+      "party": "C",
+      "constituency": "Stockholms kommun"
+    },
+    {
       "id": "0392083468315",
       "name": "Lotta Björklund",
       "party": "M",
@@ -1147,6 +1165,12 @@
       "name": "Camilla Mårtensen",
       "party": "L",
       "constituency": "Skåne läns södra"
+    },
+    {
+      "id": "0397205342021",
+      "name": "Johan Britz",
+      "party": "L",
+      "constituency": "Stockholms län"
     },
     {
       "id": "0398471271026",
@@ -1701,6 +1725,12 @@
       "constituency": "Östergötlands län"
     },
     {
+      "id": "0528215451435",
+      "name": "Erik Berg",
+      "party": "L",
+      "constituency": "Uppsala län"
+    },
+    {
       "id": "0530395429228",
       "name": "Maria Forsberg",
       "party": "V",
@@ -2221,6 +2251,12 @@
       "name": "Håkan Svenneling",
       "party": "V",
       "constituency": "Värmlands län"
+    },
+    {
+      "id": "0684642098921",
+      "name": "Gabriella Toftered",
+      "party": "L",
+      "constituency": "Göteborgs kommun"
     },
     {
       "id": "068822158616",
@@ -3265,6 +3301,12 @@
       "name": "Patrik Karlson",
       "party": "L",
       "constituency": "Östergötlands län"
+    },
+    {
+      "id": "0973566938927",
+      "name": "Elisabet Lann",
+      "party": "KD",
+      "constituency": "Göteborgs kommun"
     },
     {
       "id": "0973782197017",

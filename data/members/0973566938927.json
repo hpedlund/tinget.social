@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "source": "Sveriges riksdag",
+  "id": "0973566938927",
+  "name": "Elisabet Lann",
+  "firstName": "Elisabet",
+  "lastName": "Lann",
+  "sortName": "Lann,Elisabet",
+  "party": "KD",
+  "constituency": "Göteborgs kommun",
+  "status": "Tjänstgörande riksdagsledamot",
+  "total": {
+    "counts": {
+      "ja": 2,
+      "nej": 0,
+      "avstar": 0,
+      "franvarande": 0
+    },
+    "eligible": 2,
+    "present": 2,
+    "attendance": 1
+  },
+  "byRiksmote": [
+    {
+      "riksmote": "2026/27",
+      "counts": {
+        "ja": 2,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 2,
+      "present": 2,
+      "attendance": 1
+    }
+  ],
+  "periods": [
+    {
+      "periodId": "2026-27",
+      "rank": 1,
+      "counts": {
+        "ja": 2,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 0
+      },
+      "eligible": 2,
+      "present": 2,
+      "attendance": 1
+    }
+  ],
+  "missedVoteIds": []
+}
